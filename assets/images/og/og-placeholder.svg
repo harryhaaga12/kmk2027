@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Annandagsenduron 2026">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1a211c"/>
+      <stop offset="55%" stop-color="#3a3f2f"/>
+      <stop offset="100%" stop-color="#6a3f22"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.06">
+    <path d="M-50 520 L500 -40 M100 700 L760 -60 M260 700 L980 40 M460 700 L1200 120"/>
+  </g>
+  <rect x="72" y="72" width="96" height="96" rx="20" fill="#d96a1f"/>
+  <text x="120" y="134" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="38" font-weight="700" fill="#ffffff">AE</text>
+  <text x="72" y="320" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="84" font-weight="700" fill="#f3f5f1">ANNANDAGSENDURON 2026</text>
+  <text x="72" y="390" font-family="Arial, Helvetica, sans-serif" font-size="38" fill="#e6dccf">26 december 2026 • Bulyckebanan, Torslanda</text>
+  <rect x="72" y="450" width="320" height="8" rx="4" fill="#d96a1f"/>
+  <text x="72" y="520" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#c9d2c8">www.example.se (uppdatera)</text>
+</svg>
