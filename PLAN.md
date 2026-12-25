@@ -51,7 +51,7 @@ Bygga en enkel, publik webbplats för **Annandagsenduron 2026** som arrangeras a
 ### Inlagt
 - Inbjudan, PM 1 och PM 2 (texterna från arrangör, lätt redigerade för webbformat; PM 2 markerad som gällande).
 - KMK-logotyp i header och som favicon (`assets/images/logo/kmk-logo-256.png`).
-- Banskiss: `assets/images/bana/banskiss.jpg` (visas på tävlingssidan, klickbar för större).
+- Banskiss: `assets/images/bana/banskiss.jpg` (uppdaterad enligt PM 2, 1649×883; visas på tävlingssidan, klickbar för större/utskrift).
 - Kasslerbild: `assets/images/kassler.jpg` (visas på tävlingssidan, korrekta proportioner).
 - Sponsorer (med lokala logotyper och länkar):
   - Beijer Byggmaterial – https://www.beijerbygg.se/
