@@ -10,10 +10,10 @@ Bygga en enkel, publik webbplats för **Annandagsenduron 2026** som arrangeras a
 - **Arrangör:** Kortedala Motorklubb (KMK)
 - **Kontakt:** info@kortedalamotorklubb.com
 - **Föranmälan (direktlänk):** https://www.facebook.com/share/p/1DxvAE7WfV/ (riktig anmälan/betalning på plats 26/12)
-- **Tider (prel.):** Anmälan på plats 09:30–10:00, förarmöte 10:15, start ca 10:45–11:00
+- **Tider (PM 2):** Anmälan på plats 09:30–10:00, förarmöte 10:15, testvarv från 10:45, Race 1 (Time attack) 11:00–11:30, Race 2 12:00, Race 3 ca 13:10
 - **Startavgift:** 100 kr medlem / 200 kr gäst (inkl. burgare), betalning på plats
-- **Format (prel.):** Lättsam skojtävling/tidsträning, troligen “Triple Crown” (3 race) beroende på väder/bana. KMK:s tidtagningssystem används (transponder tillhandahålls).
-- **Bana:** Till ~90% vanliga banan, fokus på lättkört/grönpilat med inslag i skogen, ev. avstickare mot folkracebanan. Mastervarv/frikörning kan tillåtas innan start.
+- **Format (PM 2, bekräftat):** Triple Crown – 3 race där lägst totalpoäng vinner. Race 1 Time attack (30 min att påbörja varv), Race 2 två varv med 5–10 s mellanrum, Race 3 tre varv masstart med avstängda motorer. DNF i race 3 = bruten tävling. KMK:s tidtagningssystem (transponder tillhandahålls). Ca 10 min/varv.
+- **Bana (PM 2):** Bandad och i princip klar, spårig och lerig, dragningen skiljer sig från vanliga träningsbanan. Rekommendation: lugnt första varv och hög blick. Banskiss bifogad.
 - **Pris:** Vinnaren får den kungliga kasslern.
 
 ## 3. Målgrupp och ton
@@ -34,7 +34,7 @@ Bygga en enkel, publik webbplats för **Annandagsenduron 2026** som arrangeras a
 
 ### Nuvarande MVP (publiceringsbar)
 - `index.html` – Hem: hero, snabbfakta, inbjudningston, nyheter, sponsorblock, CTA till anmälan.
-- `tavlingen.html` – Tävlingen: inbjudan + PM 1, tidsschema, praktisk info, banskiss, kassler-pris.
+- `tavlingen.html` – Tävlingen: PM 2 (senast), inbjudan + PM 1, tidsschema, praktisk info, banskiss, kassler-pris.
 - `anmalan.html` – Anmälan: Facebook-länk, tider, avgifter, FAQ.
 - `sponsorer.html` – Sponsorer/partners + kontakt för sponsring.
 
@@ -49,7 +49,7 @@ Bygga en enkel, publik webbplats för **Annandagsenduron 2026** som arrangeras a
 ## 6. Innehåll och tillgångar (nuläge)
 
 ### Inlagt
-- Inbjudan och PM 1 (texterna från arrangör, lätt redigerade för webbformat).
+- Inbjudan, PM 1 och PM 2 (texterna från arrangör, lätt redigerade för webbformat; PM 2 markerad som gällande).
 - KMK-logotyp i header och som favicon (`assets/images/logo/kmk-logo-256.png`).
 - Banskiss: `assets/images/bana/banskiss.jpg` (visas på tävlingssidan, klickbar för större).
 - Kasslerbild: `assets/images/kassler.jpg` (visas på tävlingssidan, korrekta proportioner).
@@ -93,10 +93,10 @@ kmk2027/
 ## 8. Öppna punkter / att komplettera
 - [ ] Exakt vägbeskrivning/adress/pin till Bulyckebanan (och ev. parkering).
 - [x] Direktlänk till anmälningstråd (föranmälan) inlagd: https://www.facebook.com/share/p/1DxvAE7WfV/
-- [ ] Bekräfta slutligt körupplägg när väder/bana är bestämt.
+- [x] Slutligt körupplägg bekräftat i PM 2 (Triple Crown, 3 race, lägst poäng vinner).
 - [ ] Ev. kontaktperson/telefon (endast om klubben vill publicera).
 - [ ] Ev. fler sponsorer/logotyper.
-- [x] Föranmälda förare inlagda på anmälningssidan (21 st, sorterade alfabetiskt, 85cc separat) + nyhetsnotis på startsidan.
+- [x] Föranmälda förare inlagda på anmälningssidan (30 st, sorterade alfabetiskt på förnamn, 85cc separat) + nyhetsnotis på startsidan.
 - [ ] Ev. OG-bild med riktig foto/logga (nu placeholder).
 - [ ] Publicera på GitHub Pages (Settings → Pages → Deploy from branch `main` / root).
 - [ ] Ev. egen domän + CNAME/DNS.
@@ -111,7 +111,7 @@ kmk2027/
 ## 10. Status
 - [x] Fas 1 (MVP): klarsidor, gemensam layout/CSS, mobilmeny, verkligt innehåll inlagt.
 - [x] Grundläggande varumärke: KMK-logga + favicon.
-- [x] Tävling-specifikt innehåll: PM/inbjudan, banskiss, kasslerbild.
+- [x] Tävling-specifikt innehåll: PM 1 + PM 2, uppdaterat tidsschema, banskiss, kasslerbild.
 - [x] Sponsorer: Beijer Byggmaterial + CEC Racing (små på startsidan, stora på sponsorsidan).
 - [ ] Publicering live (GitHub Pages) – kvar att aktivera.
 - [ ] Efter-event (resultat/galleri) – vid behov.

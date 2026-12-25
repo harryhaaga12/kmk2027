@@ -11,7 +11,7 @@ En enkel, statisk webbplats för **Annandagsenduron 2026** hos Kortedala Motorkl
 
 ## Sidor (MVP)
 - `index.html` – startsida med snabbfakta, inbjudan och CTA
-- `tavlingen.html` – inbjudan + PM 1 + tidsschema
+- `tavlingen.html` – PM 2, inbjudan + PM 1 + tidsschema
 - `anmalan.html` – anmälan, avgifter och tider
 - `sponsorer.html` – sponsorer/partners
 - `assets/css/styles.css` – gemensam styling
